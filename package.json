@@ -1,0 +1,61 @@
+{
+  "name": "@frankfmy/centbraid",
+  "version": "0.1.0",
+  "description": "Split integer amounts by weight, keep every minor unit and explain exactly who received the remainder.",
+  "license": "MIT",
+  "author": {
+    "name": "Artem Prianishnikov",
+    "email": "Pryanishnikovartem@gmail.com",
+    "url": "https://github.com/FrankFMY"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FrankFMY/centbraid.git"
+  },
+  "homepage": "https://github.com/FrankFMY/centbraid#readme",
+  "bugs": {
+    "url": "https://github.com/FrankFMY/centbraid/issues"
+  },
+  "keywords": [
+    "bigint",
+    "allocation",
+    "apportionment",
+    "money",
+    "largest-remainder",
+    "rounding",
+    "typescript",
+    "installments"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist/index.js",
+    "dist/index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "example": "node examples/quickstart.mjs",
+    "verify": "npm run check && npm test && npm run example"
+  },
+  "devDependencies": {
+    "typescript": "7.1.2"
+  }
+}
