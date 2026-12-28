@@ -2,11 +2,13 @@
 
 Rounding each share of a weighted split independently can lose a minor unit or add one. Centbraid distributes the leftover units so the shares sum to the signed input total. Use `bigint` for amounts and weights.
 
-[Install from source](#run-from-source) · [npm](https://www.npmjs.com/package/@frankfmy/centbraid) · [MIT](https://github.com/FrankFMY/centbraid/blob/main/LICENSE)
+[Build from source](#run-from-source) · [Release v0.1.0](https://github.com/FrankFMY/centbraid/releases/tag/v0.1.0) · [MIT](https://github.com/FrankFMY/centbraid/blob/main/LICENSE)
 
 ```sh
-npm install @frankfmy/centbraid
+npm install https://github.com/FrankFMY/centbraid/releases/download/v0.1.0/frankfmy-centbraid-0.1.0.tgz
 ```
+
+This installs `@frankfmy/centbraid` from the [GitHub release](https://github.com/FrankFMY/centbraid/releases/tag/v0.1.0). The pinned archive is ready to use; there is no build step in your application. To verify the download separately, compare its SHA-256 with `SHA256SUMS` on the release page.
 
 ```js
 import { allocate, explain, installment } from '@frankfmy/centbraid';
